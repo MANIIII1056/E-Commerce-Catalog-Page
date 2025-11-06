@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "title": "Bluetooth Headphones",
+    "description": "Wireless over-ear headphones with deep bass and 30-hour battery life.",
+    "price": 2499,
+    "rating": 4.4,
+    "inStock": true,
+    "category": "Audio",
+    "image": "Blutooth Headphone.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Smartwatch S3",
+    "description": "Fitness tracking, heart-rate monitor, and notifications on your wrist.",
+    "price": 3999,
+    "rating": 4.2,
+    "inStock": true,
+    "category": "Wearables",
+    "image": "https://picsum.photos/seed/watch/600/400"
+  },
+  {
+    "id": 3,
+    "title": "USB-C Fast Charger",
+    "description": "25W compact wall charger for phones and tablets.",
+    "price": 799,
+    "rating": 4.5,
+    "inStock": true,
+    "category": "Accessories",
+    "image": "https://picsum.photos/seed/charger/600/400"
+  },
+  {
+    "id": 4,
+    "title": "4K Action Camera",
+    "description": "Water-resistant, wide-angle lens with stabilisation.",
+    "price": 5499,
+    "rating": 4.1,
+    "inStock": false,
+    "category": "Cameras",
+    "image": "https://picsum.photos/seed/cam4k/600/400"
+  },
+  {
+    "id": 5,
+    "title": "Mechanical Keyboard",
+    "description": "Tactile switches, white backlight, and compact TKL layout.",
+    "price": 2999,
+    "rating": 4.6,
+    "inStock": true,
+    "category": "PC",
+    "image": "https://picsum.photos/seed/keyboard/600/400"
+  },
+  {
+    "id": 6,
+    "title": "1080p Web Camera",
+    "description": "Autofocus webcam for crisp online meetings and streaming.",
+    "price": 1599,
+    "rating": 4.0,
+    "inStock": true,
+    "category": "Cameras",
+    "image": "https://picsum.photos/seed/webcam/600/400"
+  },
+  {
+    "id": 7,
+    "title": "Portable SSD 1TB",
+    "description": "High-speed external storage with USB-C.",
+    "price": 6499,
+    "rating": 4.7,
+    "inStock": true,
+    "category": "Storage",
+    "image": "https://picsum.photos/seed/ssd/600/400"
+  },
+  {
+    "id": 8,
+    "title": "Wireless Mouse",
+    "description": "Ergonomic design with adjustable DPI.",
+    "price": 699,
+    "rating": 4.3,
+    "inStock": false,
+    "category": "PC",
+    "image": "https://picsum.photos/seed/mouse/600/400"
+  },
+  {
+    "id": 9,
+    "title": "Noise-Cancelling Earbuds",
+    "description": "ANC earbuds with transparency mode and charging case.",
+    "price": 3299,
+    "rating": 4.4,
+    "inStock": true,
+    "category": "Audio",
+    "image": "https://picsum.photos/seed/earbuds/600/400"
+  }
+]
